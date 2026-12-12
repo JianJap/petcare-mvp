@@ -2,6 +2,14 @@
 
 Implementación Frontend del **MVP funcional de PetCare** desarrollada con **React 19 + Vite + Vitest + Testing Library**, coherente con la guía de estilos (UI Kit WCAG 2.1 AA), wireframes, User Flow y prototipo de **Figma** de la Actividad 2, y con las historias de usuario (`HU-01`, `HU-02`, `HU-03`) y requisitos (`RF-01` a `RF-10`, `RNF-01` a `RNF-06`) definidos en la Actividad 1.
 
+## Enlaces del Proyecto
+
+- **Despliegue Funcional (GitHub Pages):** https://jianjap.github.io/petcare-mvp/
+- **Repositorio Público (GitHub):** https://github.com/JianJap/petcare-mvp
+- **Prototipo Interactivo (Figma Make):** https://www.figma.com/make/XBYzvSaqQxpUaX4WCKddGE
+- **Diseño de Alta Fidelidad (Figma Design):** https://www.figma.com/design/pftCPjBPuKr8wjQYDPXPXq?node-id=1-3
+- **User Flow y Customer Journey Map (FigJam):** https://www.figma.com/board/nLqdgtiIN3ksINj5mHqiAg
+
 ## Funcionalidades Implementadas
 
 - **Catálogo Público y Búsqueda Filtrada (`HU-01` / `RF-01`):** Filtros combinables por texto, categoría (`Peluquería`, `Veterinaria`, `Paseo`, `Guardería`), zona de Bogotá y modalidad (`A domicilio` / `En local`), con tarifas transparentes en COP y estado vacío controlado.
